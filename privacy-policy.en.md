@@ -23,7 +23,7 @@ You can reach me at kudlachkiryl@gmail.com.
 This data is never synced and never leaves your phone:
 
 - app preferences;
-- AI chat history and your AI consents;
+- AI chat history (except a reply you report, see "AI features") and your AI consents;
 - sex and birth date;
 - step goal;
 - auto-backup settings (Settings → Auto backup);
@@ -83,6 +83,8 @@ Only if you turn on "Use my body details" yourself: height, weight, sex and age.
 
 Do not type personal details you do not want to share into the chat: the text of your message is sent as written.
 
+If you tap "Report reply" under an AI answer and confirm, the text of that answer, the chat type (coach or dietitian) and your user ID are saved on our server (Supabase, EU, Frankfurt) so the developer can review offensive answers and improve the app. Your question is not included. Reports are deleted with your account.
+
 Never sent: your name, e-mail, user ID, photos or other measurements.
 
 Groq has Zero Data Retention switched on: requests are not stored and not used for training.
@@ -127,7 +129,7 @@ The app has no analytics, crash reporting, ads or tracking. Your data is not sol
 
 Data on the server is kept until you delete it or your account.
 
-AI usage counters are kept until the account is deleted.
+AI usage counters and AI reply reports are kept until the account is deleted.
 
 The server providers keep short technical logs (time of request, errors) for a limited time set by the provider.
 
@@ -138,7 +140,7 @@ Data on the device stays until you delete it or the app.
 In the app: Settings → Account → "Delete account and all data". This deletes:
 
 - your account;
-- all synced data and photos on the server;
+- all synced data, photos and AI reply reports on the server;
 - personal data on the device (sex, birth date, AI chats and consents, step goal, auto-backup settings, your consent to server storage);
 - progress-photo files and the food search cache on the device.
 

@@ -6,7 +6,7 @@ Developer: Kiryl Kudlach (kudlachkiryl@gmail.com)
 1. Open **Settings → Account**.
 2. Tap **Delete account and all data** and confirm.
 
-This deletes right away: your account, all your data on the server (workouts, exercises, plans, body measurements, progress photos, food diary, AI usage counters) and the app's data on this device.
+This deletes right away: your account, all your data on the server (workouts, exercises, plans, body measurements, progress photos, food diary, AI usage counters, AI reply reports) and the app's data on this device.
 
 Before deleting you can save a copy: **Settings → Export and import**.
 

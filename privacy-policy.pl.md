@@ -23,7 +23,7 @@ Kontakt: kudlachkiryl@gmail.com.
 Te dane nigdy się nie synchronizują i nie opuszczają telefonu:
 
 - ustawienia aplikacji;
-- historia czatów z AI i Twoje zgody na AI;
+- historia czatów z AI (poza odpowiedzią, którą zgłosisz, zob. „AI”) i Twoje zgody na AI;
 - płeć i data urodzenia;
 - cel kroków;
 - ustawienia automatycznej kopii (Ustawienia → Automatyczna kopia);
@@ -83,6 +83,8 @@ Tylko jeśli sam włączysz „Uwzględnij moje parametry”: wzrost, waga, płe
 
 Nie wpisuj na czacie danych osobowych, którymi nie chcesz się dzielić: treść wiadomości jest wysyłana w takiej postaci, w jakiej ją napiszesz.
 
+Jeśli pod odpowiedzią AI naciśniesz „Zgłoś odpowiedź” i potwierdzisz, treść tej odpowiedzi, rodzaj czatu (trener lub dietetyk) i Twój identyfikator użytkownika zostaną zapisane na naszym serwerze (Supabase, UE, Frankfurt), aby deweloper mógł przejrzeć obraźliwe odpowiedzi i ulepszyć aplikację. Twoje pytanie nie jest wysyłane. Zgłoszenia są usuwane razem z kontem.
+
 Nigdy nie wysyłamy: imienia, e-maila, identyfikatora użytkownika, zdjęć ani innych pomiarów.
 
 W Groq włączono Zero Data Retention: zapytania nie są zapisywane ani używane do trenowania.
@@ -127,7 +129,7 @@ W aplikacji nie ma analityki, raportów o błędach, reklam ani śledzenia. Dany
 
 Dane na serwerze są przechowywane, dopóki ich nie usuniesz lub dopóki istnieje konto.
 
-Liczniki użycia AI są przechowywane do usunięcia konta.
+Liczniki użycia AI i zgłoszenia odpowiedzi AI są przechowywane do usunięcia konta.
 
 Dostawcy usług serwerowych przechowują krótkie logi techniczne (czas zapytania, błędy) przez ograniczony czas ustalany przez dostawcę.
 
@@ -138,7 +140,7 @@ Dane na urządzeniu zostają, dopóki ich nie usuniesz lub nie odinstalujesz apl
 W aplikacji: Ustawienia → Konto → „Usuń konto i wszystkie dane”. To usuwa:
 
 - konto;
-- wszystkie zsynchronizowane dane i zdjęcia na serwerze;
+- wszystkie zsynchronizowane dane, zdjęcia i zgłoszenia odpowiedzi AI na serwerze;
 - dane osobowe na urządzeniu (płeć, data urodzenia, czaty i zgody AI, cel kroków, ustawienia automatycznej kopii, zgoda na przechowywanie na serwerze);
 - pliki zdjęć postępów i pamięć podręczną wyszukiwania produktów na urządzeniu.
 

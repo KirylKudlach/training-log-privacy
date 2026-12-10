@@ -6,7 +6,7 @@ Deweloper: Kiryl Kudlach (kudlachkiryl@gmail.com)
 1. Otwórz **Ustawienia → Konto**.
 2. Naciśnij **Usuń konto i wszystkie dane** i potwierdź.
 
-Od razu usuwane są: Twoje konto, wszystkie Twoje dane na serwerze (treningi, ćwiczenia, plany, pomiary ciała, zdjęcia postępów, dziennik żywienia, liczniki zapytań do AI) oraz dane aplikacji na tym urządzeniu.
+Od razu usuwane są: Twoje konto, wszystkie Twoje dane na serwerze (treningi, ćwiczenia, plany, pomiary ciała, zdjęcia postępów, dziennik żywienia, liczniki zapytań do AI, zgłoszenia odpowiedzi AI) oraz dane aplikacji na tym urządzeniu.
 
 Przed usunięciem możesz zapisać kopię: **Ustawienia → Eksport i import**.
 
