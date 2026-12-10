@@ -1,4 +1,4 @@
-# Training Log — delete your account and data
+# Treno — delete your account and data
 
 Developer: Kiryl Kudlach (kudlachkiryl@gmail.com)
 

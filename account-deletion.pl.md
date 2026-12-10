@@ -1,4 +1,4 @@
-# Training Log — usuwanie konta i danych
+# Treno — usuwanie konta i danych
 
 Deweloper: Kiryl Kudlach (kudlachkiryl@gmail.com)
 

@@ -1,4 +1,4 @@
-# Training Log — удаление аккаунта и данных
+# Treno — удаление аккаунта и данных
 
 Разработчик: Kiryl Kudlach (kudlachkiryl@gmail.com)
 
