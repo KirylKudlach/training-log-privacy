@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-_Zaktualizowano: 9 grudnia 2026_
+_Zaktualizowano: 11 grudnia 2026_
 
 Ta aplikacja służy do zapisywania treningów, pomiarów ciała i żywienia. Tutaj prostym językiem opisano, jakie dane przechowuje, dokąd trafiają i jak je usunąć. Tylko to, co aplikacja naprawdę robi.
 
@@ -34,7 +34,7 @@ W trybie gościa (bez konta) na urządzeniu zostaje wszystko. Wychodzą tylko za
 
 ## Konto
 
-Zalogować się można e-mailem i hasłem albo przez Google, Facebook, VK ID lub Yandex ID (dostępne są tylko przyciski widoczne w aplikacji). Logowanie obsługuje Supabase: przechowuje Twój e-mail oraz, przy logowaniu przez jedną z tych usług, podstawowe dane profilu, które ona przekazuje (imię, e-mail, link do zdjęcia profilowego, identyfikator konta). Wiadomości do logowania (potwierdzenie adresu, reset hasła) są wysyłane na Twój adres wyłącznie w tym celu.
+Zalogować się można e-mailem i hasłem albo przez Google, Facebook, VK ID lub Yandex ID (dostępne są tylko przyciski widoczne w aplikacji). Logowanie obsługuje Supabase: przechowuje Twój e-mail oraz, przy logowaniu przez jedną z tych usług, podstawowe dane profilu, które ona przekazuje (imię, e-mail, link do zdjęcia profilowego, identyfikator konta). Wiadomości do logowania (potwierdzenie adresu, reset hasła) są wysyłane na Twój adres wyłącznie w tym celu, przez usługę pocztową Resend (Resend, Inc., USA). Resend otrzymuje Twój adres e-mail i treść wiadomości oraz przechowuje dziennik wysyłki do 30 dni.
 
 Token sesji jest zapisany na Twoim urządzeniu.
 
@@ -168,6 +168,8 @@ Z aplikacji można korzystać od 16. roku życia. Jeśli masz mniej lat, nie zak
 ## Przekazywanie danych do USA
 
 Jeśli wybierzesz logowanie przez Google, Facebook (Meta), VK ID (VK, Rosja) lub Yandex ID (Yandex, Rosja), ta usługa potwierdza Twoją tożsamość zgodnie z własną polityką prywatności, a Supabase otrzymuje Twój e-mail i podstawowe dane profilu. Aplikacja nie przekazuje tym usługom nic więcej.
+
+Wiadomości do logowania są wysyłane przez Resend (USA): otrzymuje on Twój adres e-mail i treść wiadomości i przetwarza je zgodnie z własnymi warunkami przetwarzania danych.
 
 Dane na potrzeby funkcji AI trafiają do Groq w USA. Przekazanie odbywa się na podstawie warunków przetwarzania danych tego dostawcy (standardowe klauzule umowne).
 

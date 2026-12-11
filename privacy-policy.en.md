@@ -1,6 +1,6 @@
 # Privacy policy
 
-_Updated: 9 December 2026_
+_Updated: 11 December 2026_
 
 This app records workouts, body measurements and nutrition. This page explains in plain words what data it keeps, where it goes and how to delete it. It describes only what the app actually does.
 
@@ -34,7 +34,7 @@ In guest mode (no account) everything stays on the device. The only things that 
 
 ## Account
 
-You can sign in with e-mail and password, or with Google, Facebook, VK ID or Yandex ID (only the buttons shown in the app are available). Sign-in is handled by Supabase, which stores your e-mail and, if you use one of these services, the basic profile data it shares (name, e-mail, profile picture link, account identifier). Sign-in e-mails (address confirmation, password reset) are sent to your address for this purpose only.
+You can sign in with e-mail and password, or with Google, Facebook, VK ID or Yandex ID (only the buttons shown in the app are available). Sign-in is handled by Supabase, which stores your e-mail and, if you use one of these services, the basic profile data it shares (name, e-mail, profile picture link, account identifier). Sign-in e-mails (address confirmation, password reset) are sent to your address for this purpose only, through the e-mail service Resend (Resend, Inc., USA). Resend receives your e-mail address and the e-mail text and keeps sending logs for up to 30 days.
 
 The session token is stored on your device.
 
@@ -168,6 +168,8 @@ You must be at least 16 to use the app. If you are younger, please do not create
 ## Transfers to the USA
 
 If you choose sign-in with Google, Facebook (Meta), VK ID (VK, Russia) or Yandex ID (Yandex, Russia), that service confirms your identity under its own privacy policy, and Supabase receives your e-mail and basic profile data. The app sends those services nothing else.
+
+Sign-in e-mails are sent through Resend (USA): it receives your e-mail address and the e-mail text, under its own data processing terms.
 
 Data for AI features is sent to Groq in the USA. The transfer relies on the provider's data processing terms (standard contractual clauses).
 
