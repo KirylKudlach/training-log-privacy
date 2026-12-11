@@ -34,7 +34,7 @@ W trybie gościa (bez konta) na urządzeniu zostaje wszystko. Wychodzą tylko za
 
 ## Konto
 
-Zalogować się można e-mailem i hasłem albo przez Google. Logowanie obsługuje Supabase: przechowuje Twój e-mail oraz, przy logowaniu przez Google, podstawowe dane profilu Google.
+Zalogować się można e-mailem i hasłem albo przez Google, Facebook, VK ID lub Yandex ID (dostępne są tylko przyciski widoczne w aplikacji). Logowanie obsługuje Supabase: przechowuje Twój e-mail oraz, przy logowaniu przez jedną z tych usług, podstawowe dane profilu, które ona przekazuje (imię, e-mail, link do zdjęcia profilowego, identyfikator konta). Wiadomości do logowania (potwierdzenie adresu, reset hasła) są wysyłane na Twój adres wyłącznie w tym celu.
 
 Token sesji jest zapisany na Twoim urządzeniu.
 
@@ -167,7 +167,7 @@ Z aplikacji można korzystać od 16. roku życia. Jeśli masz mniej lat, nie zak
 
 ## Przekazywanie danych do USA
 
-Jeśli wybierzesz logowanie przez Google, Google potwierdza Twoją tożsamość, a Supabase otrzymuje Twój e-mail i podstawowe dane profilu.
+Jeśli wybierzesz logowanie przez Google, Facebook (Meta), VK ID (VK, Rosja) lub Yandex ID (Yandex, Rosja), ta usługa potwierdza Twoją tożsamość zgodnie z własną polityką prywatności, a Supabase otrzymuje Twój e-mail i podstawowe dane profilu. Aplikacja nie przekazuje tym usługom nic więcej.
 
 Dane na potrzeby funkcji AI trafiają do Groq w USA. Przekazanie odbywa się na podstawie warunków przetwarzania danych tego dostawcy (standardowe klauzule umowne).
 

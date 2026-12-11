@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Treno</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 30rem; margin: 3rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; }
+  a.btn { display: inline-block; margin-top: 1rem; padding: .8rem 1.4rem; border-radius: .6rem; background: #D2401A; color: #fff; text-decoration: none; font-weight: 600; }
+  .muted { color: #666; font-size: .95rem; }
+</style>
+</head>
+<body>
+<h1 id="title"></h1>
+<p id="text"></p>
+<p><a id="open" class="btn" hidden></a></p>
+<p id="hint" class="muted"></p>
+<script>
+// Target of the links in Treno's auth emails (Supabase templates:
+// {{ .RedirectTo }}?token_hash={{ .TokenHash }}&type=...). Gmail does not open custom-scheme links,
+// so this https page hands the token to the app. On a computer, a sign-up link is confirmed here
+// through Supabase's own verify link; a password reset has to be opened on the phone.
+const SUPABASE = 'https://fcurtixdmtjaswladpaj.supabase.co';
+const T = {
+  ru: { open: 'Открыть Treno', appTitle: 'Открываем Treno…', appText: 'Если приложение не открылось само, нажмите кнопку.', appHint: 'Кнопка не работает? Убедитесь, что Treno установлен на этом телефоне.',
+        doneTitle: 'Почта подтверждена', doneText: 'Вернитесь в Treno на телефоне и войдите с этой почтой и паролем.',
+        resetTitle: 'Откройте письмо на телефоне', resetText: 'Сменить пароль можно только в приложении Treno. Откройте это письмо на телефоне, где установлен Treno, и нажмите ссылку там.',
+        badTitle: 'Ссылка неполная', badText: 'Похоже, ссылку обрезали при копировании. Откройте письмо ещё раз и нажмите ссылку целиком или запросите новое письмо в приложении.',
+        errTitle: 'Ссылка устарела', errText: 'Эта ссылка уже использована или истекла. Запросите новое письмо в приложении Treno.' },
+  en: { open: 'Open Treno', appTitle: 'Opening Treno…', appText: 'If the app did not open by itself, tap the button.', appHint: 'Button does nothing? Make sure Treno is installed on this phone.',
+        doneTitle: 'Email confirmed', doneText: 'Go back to Treno on your phone and sign in with this email and your password.',
+        resetTitle: 'Open the email on your phone', resetText: 'The password can only be changed in the Treno app. Open this email on the phone where Treno is installed and tap the link there.',
+        badTitle: 'The link is incomplete', badText: 'The link seems to have been cut when copied. Open the email again and tap the whole link, or request a new email in the app.',
+        errTitle: 'The link has expired', errText: 'This link was already used or has expired. Request a new email in the Treno app.' },
+  pl: { open: 'Otwórz Treno', appTitle: 'Otwieramy Treno…', appText: 'Jeśli aplikacja nie otworzyła się sama, naciśnij przycisk.', appHint: 'Przycisk nie działa? Sprawdź, czy Treno jest zainstalowane na tym telefonie.',
+        doneTitle: 'E-mail potwierdzony', doneText: 'Wróć do Treno na telefonie i zaloguj się tym adresem i hasłem.',
+        resetTitle: 'Otwórz wiadomość na telefonie', resetText: 'Hasło można zmienić tylko w aplikacji Treno. Otwórz tę wiadomość na telefonie z zainstalowanym Treno i kliknij link tam.',
+        badTitle: 'Link jest niepełny', badText: 'Link mógł zostać ucięty przy kopiowaniu. Otwórz wiadomość ponownie i kliknij cały link albo poproś o nową wiadomość w aplikacji.',
+        errTitle: 'Link wygasł', errText: 'Ten link został już użyty lub wygasł. Poproś o nową wiadomość w aplikacji Treno.' },
+};
+const lang = (navigator.language || 'en').slice(0, 2);
+const t = T[lang] || T.en;
+document.documentElement.lang = T[lang] ? lang : 'en';
+const show = (title, text, hint) => {
+  document.getElementById('title').textContent = title;
+  document.getElementById('text').textContent = text;
+  document.getElementById('hint').textContent = hint || '';
+};
+const q = new URLSearchParams(location.search);
+const hash = new URLSearchParams(location.hash.slice(1));
+const tokenHash = q.get('token_hash');
+const type = q.get('type');
+if (q.get('done') === '1') {
+  // Back from Supabase's verify link: an error comes in the fragment.
+  // Supabase returns session tokens in the fragment: drop them from the address bar and history.
+  history.replaceState(null, '', location.pathname + '?done=1');
+  if (hash.get('error')) show(t.errTitle, t.errText); else show(t.doneTitle, t.doneText);
+} else if (!tokenHash || !/^[\w-]{1,512}$/.test(tokenHash) || !['signup', 'email', 'recovery'].includes(type)) {
+  show(t.badTitle, t.badText);
+} else if (/Android/i.test(navigator.userAgent)) {
+  const params = 'token_hash=' + encodeURIComponent(tokenHash) + '&type=' + encodeURIComponent(type);
+  const link = 'intent://auth-callback?' + params + '#Intent;scheme=traininglog;package=com.kirylkudlach.treno;end';
+  const a = document.getElementById('open');
+  a.href = link; a.textContent = t.open; a.hidden = false;
+  show(t.appTitle, t.appText, t.appHint);
+  location.href = link;
+} else if (type === 'recovery') {
+  show(t.resetTitle, t.resetText);
+} else {
+  const back = location.origin + location.pathname + '?done=1';
+  location.replace(SUPABASE + '/auth/v1/verify?token=' + encodeURIComponent(tokenHash) +
+    '&type=' + encodeURIComponent(type) + '&redirect_to=' + encodeURIComponent(back));
+}
+</script>
+</body>
+</html>
