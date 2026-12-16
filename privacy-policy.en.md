@@ -1,186 +1,205 @@
 # Privacy policy
 
-_Updated: 11 December 2026_
+_Updated: 16 December 2026_
 
-This app records workouts, body measurements and nutrition. This page explains in plain words what data it keeps, where it goes and how to delete it. It describes only what the app actually does.
+Treno is an app for logging workouts, body measurements and nutrition. This policy explains what information we collect, why we need it, who we share it with and how you can control it.
 
-## Who is responsible for your data
+## The short version
 
-Data controller: Kiryl Kudlach, a private person, an independent developer in Poland.
-
-You can reach me at kudlachkiryl@gmail.com.
-
-## In short
-
-- Without an account, everything stays on your device.
+- Without an account, all your data stays on your device.
 - With an account, workouts, measurements, progress photos and food diary sync to a server in the EU.
-- AI features send your request to Groq (USA). Your name, e-mail and photos are not sent.
-- No ads, analytics, crash reporting or tracking. Your data is not sold.
-- You can delete your account and all data inside the app.
+- AI features send your request to servers in the USA. Your name, e-mail and photos are not sent.
+- The app has no ads, no analytics and no crash reporting. We do not sell your data.
+- You can delete your account and all data right in the app.
 
-## What stays on your device only
+## Who we are
 
-This data is never synced and never leaves your phone:
+Treno is made by Kiryl Kudlach, an independent developer based in Poland. In this policy, “we” means him. He is the controller of your data and is responsible for it as a private person.
 
-- app preferences;
-- AI chat history (except a reply you report, see "AI features") and your AI consents;
-- sex and birth date;
+You can write to us at kudlachkiryl@gmail.com.
+
+## What stays only on your phone
+
+This information is never synced and never leaves your phone:
+
+- app settings;
+- your AI chat history and AI consents (except a reply you report, see the AI section);
+- sex and date of birth;
 - step goal;
-- auto-backup settings (Settings → Auto backup);
+- auto-backup settings;
 - the Open Food Facts product cache;
-- onboarding flags.
+- marks for the onboarding and tips you have seen.
 
-In guest mode (no account) everything stays on the device. The only things that leave it are AI and Open Food Facts requests that you start yourself; AI needs an account.
+Without an account, everything stays on the device. The only requests that leave it are the ones you start yourself: Open Food Facts searches and AI requests (AI needs an account).
 
-## Account
+## What we need for your account
 
-You can sign in with e-mail and password, or with Google, Facebook, VK ID or Yandex ID (only the buttons shown in the app are available). Sign-in is handled by Supabase, which stores your e-mail and, if you use one of these services, the basic profile data it shares (name, e-mail, profile picture link, account identifier). Sign-in e-mails (address confirmation, password reset) are sent to your address for this purpose only, through the e-mail service Resend (Resend, Inc., USA). Resend receives your e-mail address and the e-mail text and keeps sending logs for up to 30 days.
+You can create an account with an e-mail and password, or sign in with Google, Facebook, VK ID or Yandex ID. The app shows only the options available right now.
 
-The session token is stored on your device.
+Sign-in runs on Supabase. It stores your e-mail and, if you sign in with another service, the profile details that service shares: name, e-mail, a link to your profile picture and an account ID. Your name and picture appear on the account screen. The picture loads from the servers of the service you signed in with.
 
-## Sync with the server
+We send address confirmation and password reset e-mails through the e-mail service Resend (Resend, Inc., USA). Resend receives your e-mail address and the message text and keeps a sending log for up to 30 days. We send no other e-mails.
 
-When you are signed in, the server receives:
+Your session token is stored on your device.
+
+## What we store on the server
+
+When you sign in, the server receives:
 
 - workouts and your own exercises;
 - plans and programs;
 - body measurements;
-- food diary, your own foods and nutrition settings.
+- your food diary, your own foods and nutrition settings.
 
-Sync is done by PowerSync, and data is stored in Supabase (Postgres), region: EU, Frankfurt. PowerSync region: EU, Ireland.
+Sync runs on PowerSync (EU region, Ireland). Data is stored in Supabase (Postgres, EU region, Frankfurt).
 
-Row-level security means each user sees only their own rows. Guest data on the device is uploaded the first time you sign in.
+The database shows each user only their own records. Data you created without an account is uploaded the first time you sign in.
 
-## Progress photos
+## How we handle progress photos
 
-The app reads only the photos you pick yourself.
+The app can only access the photos you pick yourself.
 
-When you are signed in, photos go to a private Supabase Storage bucket, in a folder just for your user. Without an account they stay on the device.
+With an account, photos are uploaded to private Supabase Storage, in a folder of your own. Without an account, they stay on the device.
 
-## Health data and your consent
+## Why we ask for consent to health data
 
-Weight, body measurements, progress photos, workouts and the food diary count as health data. The law (GDPR, Art. 9(2)(a)) requires your explicit consent to store them.
+Weight, body measurements, progress photos, workouts and your food diary count as health data. To store them on the server, we need your explicit consent (GDPR, Art. 9(2)(a)).
 
-Before you sign up or sign in, you tick a checkbox saying you agree that this data is stored on the server for sync. Without it you cannot sign in, but guest mode works fully.
+When you sign up or sign in, you tick a box to agree that this data is stored on the server for sync. You cannot sign in without it, but the app works fully without an account.
 
-You can withdraw consent at any time: sign out and delete your account (Settings → Account). The data on the server is erased.
+You can withdraw your consent at any time. Delete your account in Settings → Account, and the data on the server is erased.
 
-## AI features
+Withdrawing consent does not make the processing done before it unlawful.
 
-AI means the "AI coach", the "AI dietitian", and AI in the exercise library (the "Not it? Ask AI" action: search and exercise draft). They work only when you are signed in.
+## How AI features work
 
-Your request goes through our Supabase Edge Function to Groq (USA). What is sent:
+AI is in three places: “AI coach”, “AI dietitian” and the exercise library (the “Not it? Ask AI” action finds an exercise or suggests a draft of a new one). These features work only when you are signed in.
 
-- your message or search query (search is limited to 200 characters);
-- the last few turns of the chat.
+Your request goes through our Supabase Edge function to an AI service on servers in the USA. We send:
 
-On by default, after you consent to AI, this is also sent (you can turn it off at the top of the chat or in Settings → AI):
+- your message or search query (up to 200 characters in search);
+- a few recent messages of the chat.
 
-- for the coach, while "Use my history" is on: a summary of the last 8 weeks of training (exercises, best weights, number of workouts);
-- for the dietitian, while "Use my food diary" is on: your goal and 7-day calorie and macro totals, without the list of foods.
+Once you agree to AI, a summary is also sent by default. You can turn it off at the top of the chat or in Settings → AI:
 
-Only if you turn on "Use my body details" yourself: height, weight, sex and age.
+- to the coach, while “Use my history” is on: workouts from the last 8 weeks (exercises, best weights, number of workouts);
+- to the dietitian, while “Use my food diary” is on: your goal and calorie and macro totals for 7 days, without the list of foods.
 
-Do not type personal details you do not want to share into the chat: the text of your message is sent as written.
+Height, weight, sex and age are sent only if you turn on “Use my body details” yourself.
 
-If you tap "Report reply" under an AI answer and confirm, the text of that answer, the chat type (coach or dietitian) and your user ID are saved on our server (Supabase, EU, Frankfurt) so the developer can review offensive answers and improve the app. Your question is not included. Reports are deleted with your account.
+We never send your name, e-mail, user ID, photos or other measurements. Your message is sent as written, so don’t type anything you don’t want to share.
 
-Never sent: your name, e-mail, user ID, photos or other measurements.
+You can withdraw your AI consent in Settings → AI. After that, no more requests go to the coach or the dietitian.
 
-Groq has Zero Data Retention switched on: requests are not stored and not used for training.
+The AI service runs in zero data retention mode: requests are not stored and not used for training.
 
-The server keeps only a daily usage counter (user ID, day, kind, count) to enforce limits. It is deleted with your account.
+If you tap “Report reply” under an AI reply and confirm, we keep the text of that reply, the chat type and your user ID on our server (Supabase, EU, Frankfurt). The developer uses this to review offensive replies. Your question is not sent.
 
-AI answers are not medical advice.
+For daily limits, the server keeps a request counter: user ID, day, request type and count. Reports and the counter are deleted with your account.
 
-## Food search (Open Food Facts)
+AI replies are not medical advice.
 
-Only when you tap search or scan a barcode, the search text or barcode and your device IP address are sent to openfoodfacts.org. It is an open database of food products built by volunteers.
+## How food search works
 
-Products you look up are cached on your device.
+When you search for a food or scan a barcode, the search text or barcode and your device’s IP address are sent to openfoodfacts.org. Open Food Facts is an open food database built by volunteers. Nothing is sent there unless you start it.
 
-## Steps and Health Connect
+Foods you find are cached on the device.
 
-On Android the app can read your step count from Health Connect (permissions READ_STEPS and READ_HEALTH_DATA_HISTORY), read-only.
+## How we use steps from Health Connect
 
-Steps are only shown on screen. They are not stored in the app database, not sent anywhere and not used by AI.
+On Android, the app can read your step count from Health Connect. It asks for read access only (READ_STEPS and READ_HEALTH_DATA_HISTORY).
 
-You can turn access off in Health Connect.
+Steps are only shown on screen. We do not store them in the database, send them anywhere or share them with AI.
 
-## Camera
+You can turn off access in Health Connect settings.
 
-The camera is used only to scan barcodes. No images are saved.
+## Why the app uses the camera
 
-## Notifications
+The camera is used only to scan barcodes. No pictures are saved.
 
-Notifications are local only: your device creates them. No push tokens are used.
+## Which notifications the app sends
 
-## Export and backups
+All notifications are created by your device: workout reminders, rest timer alerts and backup reminders. We do not use push tokens.
 
-You can export your data as JSON or CSV through the system share sheet (Settings → Export and import). On Android you can turn on auto-backup into a folder you choose.
+## What happens to exported files
 
-These files go wherever you send them. After that you are responsible for them.
+You can export your data to JSON or CSV through the system Share menu (Settings → Export and import). On Android, you can turn on auto-backup to a folder you choose.
 
-## No tracking
+Files go wherever you send them. From then on, you are responsible for them.
 
-The app has no analytics, crash reporting, ads or tracking. Your data is not sold.
+## What we don’t do
 
-## How long data is kept
+The app has no ads, analytics, crash reporting or tracking. We do not sell your data or share it with advertisers.
 
-Data on the server is kept until you delete it or your account.
+## Our legal basis for using your data
 
-AI usage counters and AI reply reports are kept until the account is deleted.
+- Account, sign-in, sign-in e-mails, sync, food search and AI exercise search: the app needs this to do what you ask (performance of a contract, GDPR Art. 6(1)(b)).
+- Health data on the server: your explicit consent (Art. 9(2)(a)), see the section on health data.
+- AI coach and AI dietitian: your consent, which the app asks for before your first message (Art. 6(1)(a)). The workout or diary summary and your body details are health data, so this is also your explicit consent to send them to the AI service (Art. 9(2)(a)).
+- Reports on AI replies and the request counter: our legitimate interest in protecting the service from abuse and reviewing harmful replies (Art. 6(1)(f)).
 
-The server providers keep short technical logs (time of request, errors) for a limited time set by the provider.
+You do not have to give us any data. Without an account or consents the app still works; only sync and AI are unavailable.
+
+## Who we share data with, and where
+
+Supabase stores data in the EU (Frankfurt), and PowerSync runs in the EU (Ireland).
+
+If you sign in with Google, Facebook (Meta), VK ID (VK, Russia) or Yandex ID (Yandex, Russia), that service confirms who you are under its own privacy policy, and Supabase receives your e-mail and profile details. We share nothing else with these services.
+
+Some data is processed in the USA:
+
+- sign-in e-mails are sent by Resend. It receives your e-mail address and the message text and processes them under its data processing terms, which include the EU standard contractual clauses;
+- AI requests are processed by an AI service on servers in the USA. The transfer relies on the standard contractual clauses in the provider’s data processing terms.
+
+You can ask for a copy of these clauses at kudlachkiryl@gmail.com.
+
+## How long we keep data
+
+Data on the server is kept while your account exists or until you delete it.
+
+AI request counters and AI reply reports are kept until the account is deleted.
+
+Our server providers keep short technical logs (request time, errors) for a period they set themselves.
 
 Data on the device stays until you delete it or the app.
 
-## Deleting your account and data
+## How to delete your account and data
 
-In the app: Settings → Account → "Delete account and all data". This deletes:
+Open Settings → Account and tap “Delete account and all data”. This deletes:
 
 - your account;
 - all synced data, photos and AI reply reports on the server;
-- personal data on the device (sex, birth date, AI chats and consents, step goal, auto-backup settings, your consent to server storage);
-- progress-photo files and the food search cache on the device.
+- personal data on the device (sex, date of birth, AI chats and consents, step goal, auto-backup settings, your consent to server storage);
+- progress photo files and the food search cache on the device.
 
-Files you exported or saved with auto-backup outside the app are not deleted: you remove them yourself.
+Files you exported or saved with auto-backup outside the app are not deleted. You remove them yourself.
 
-Before deleting, you can save your data: Settings → Export and import. Deletion cannot be undone.
+Before deleting, you can save your data in Settings → Export and import. Deletion cannot be undone.
 
 ## Your rights
 
-You have the right to:
+You can:
 
 - access your data and get a copy;
 - correct it;
-- have it deleted;
+- ask us to delete it;
+- get your data in a machine-readable format (Settings → Export and import, JSON or CSV);
 - restrict or object to processing;
 - withdraw consent at any time;
 - complain to the Polish data protection authority: Prezes Urzędu Ochrony Danych Osobowych (UODO).
 
-Much of this you can do inside the app. For the rest, write to kudlachkiryl@gmail.com.
+You can do much of this right in the app. For anything else, write to us at kudlachkiryl@gmail.com.
 
-## Age
+## Minimum age
 
-You must be at least 16 to use the app. If you are younger, please do not create an account.
+Treno is for people aged 16 and over. If you are under 16, do not create an account.
 
-## Transfers to the USA
+## How we tell you about changes
 
-If you choose sign-in with Google, Facebook (Meta), VK ID (VK, Russia) or Yandex ID (Yandex, Russia), that service confirms your identity under its own privacy policy, and Supabase receives your e-mail and basic profile data. The app sends those services nothing else.
+If we start handling data differently, we will update this policy and the date at the top. The current version is always in Settings → Privacy.
 
-Sign-in e-mails are sent through Resend (USA): it receives your e-mail address and the e-mail text, under its own data processing terms.
+## How to contact us
 
-Data for AI features is sent to Groq in the USA. The transfer relies on the provider's data processing terms (standard contractual clauses).
+If you have questions about this policy or your data, write to kudlachkiryl@gmail.com.
 
-Supabase data is stored in the EU (Frankfurt). PowerSync region: EU, Ireland.
-
-## Changes to this policy
-
-If the app starts handling data differently, I will update this text and the date at the top. The current version is always under Settings → Privacy.
-
-## Contact
-
-For questions about your data, write to kudlachkiryl@gmail.com.
-
-Controller: Kiryl Kudlach.
+Data controller: Kiryl Kudlach.
