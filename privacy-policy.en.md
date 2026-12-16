@@ -8,7 +8,7 @@ Treno is an app for logging workouts, body measurements and nutrition. This poli
 
 - Without an account, all your data stays on your device.
 - With an account, workouts, measurements, progress photos and food diary sync to a server in the EU.
-- AI features send your request to servers in the USA. Your name, e-mail and photos are not sent.
+- AI features send your request to servers in the USA. Your name, e-mail and progress photos are not sent. A food photo is sent only when you ask AI to recognize a dish.
 - The app has no ads, no analytics and no crash reporting. We do not sell your data.
 - You can delete your account and all data right in the app.
 
@@ -73,7 +73,7 @@ Withdrawing consent does not make the processing done before it unlawful.
 
 ## How AI features work
 
-AI is in three places: “AI coach”, “AI dietitian” and the exercise library (the “Not it? Ask AI” action finds an exercise or suggests a draft of a new one). These features work only when you are signed in.
+AI is in four places: “AI coach”, “AI dietitian”, the exercise library (the “Not it? Ask AI” action finds an exercise or suggests a draft of a new one) and the “Photo” button in the food diary. These features work only when you are signed in.
 
 Your request goes through our Supabase Edge function to an AI service on servers in the USA. We send:
 
@@ -87,9 +87,11 @@ Once you agree to AI, a summary is also sent by default. You can turn it off at 
 
 Height, weight, sex and age are sent only if you turn on “Use my body details” yourself.
 
-We never send your name, e-mail, user ID, photos or other measurements. Your message is sent as written, so don’t type anything you don’t want to share.
+The “Photo” button sends a picture of your meal, made smaller on your phone. AI finds the foods in it and estimates grams, calories and macros; you check the result before anything is saved. We do not keep the picture on our server or in logs. Photos need the same consent as the AI dietitian. Don’t photograph people or documents.
 
-You can withdraw your AI consent in Settings → AI. After that, no more requests go to the coach or the dietitian.
+We never send your name, e-mail, user ID, progress photos or other measurements. Your message is sent as written, so don’t type anything you don’t want to share.
+
+You can withdraw your AI consent in Settings → AI. After that, no more requests or food photos go to the coach, the dietitian or the photo recognition.
 
 The AI service runs in zero data retention mode: requests are not stored and not used for training.
 
@@ -135,7 +137,7 @@ The app has no ads, analytics, crash reporting or tracking. We do not sell your 
 
 - Account, sign-in, sign-in e-mails, sync, food search and AI exercise search: the app needs this to do what you ask (performance of a contract, GDPR Art. 6(1)(b)).
 - Health data on the server: your explicit consent (Art. 9(2)(a)), see the section on health data.
-- AI coach and AI dietitian: your consent, which the app asks for before your first message (Art. 6(1)(a)). The workout or diary summary and your body details are health data, so this is also your explicit consent to send them to the AI service (Art. 9(2)(a)).
+- AI coach, AI dietitian and food photo recognition: your consent, which the app asks for before your first message (Art. 6(1)(a)). The workout or diary summary and your body details are health data, so this is also your explicit consent to send them to the AI service (Art. 9(2)(a)).
 - Reports on AI replies and the request counter: our legitimate interest in protecting the service from abuse and reviewing harmful replies (Art. 6(1)(f)).
 
 You do not have to give us any data. Without an account or consents the app still works; only sync and AI are unavailable.

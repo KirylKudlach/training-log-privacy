@@ -8,7 +8,7 @@ Treno to aplikacja do zapisywania treningów, pomiarów ciała i odżywiania. Ta
 
 - Bez konta wszystkie dane zostają na Twoim urządzeniu.
 - Z kontem treningi, pomiary, zdjęcia postępów i dziennik żywienia synchronizują się z serwerem w UE.
-- Funkcje AI wysyłają Twoje zapytanie na serwery w USA. Imię, e-mail i zdjęcia nie są wysyłane.
+- Funkcje AI wysyłają Twoje zapytanie na serwery w USA. Imię, e-mail i zdjęcia postępów nie są wysyłane. Zdjęcie posiłku jest wysyłane tylko wtedy, gdy sam rozpoznajesz danie ze zdjęcia.
 - W aplikacji nie ma reklam, analityki ani raportów o błędach. Nie sprzedajemy danych.
 - Konto i wszystkie dane możesz usunąć w samej aplikacji.
 
@@ -73,7 +73,7 @@ Wycofanie zgody nie wpływa na zgodność z prawem przetwarzania, które odbyło
 
 ## Jak działają funkcje AI
 
-AI działa w trzech miejscach: „Trener AI”, „Dietetyk AI” i biblioteka ćwiczeń (akcja „Nie to? Zapytaj AI” wyszukuje ćwiczenie lub proponuje szkic nowego). Te funkcje działają tylko po zalogowaniu.
+AI działa w czterech miejscach: „Trener AI”, „Dietetyk AI”, biblioteka ćwiczeń (akcja „Nie to? Zapytaj AI” wyszukuje ćwiczenie lub proponuje szkic nowego) i przycisk „Zdjęcie” w dzienniku posiłków. Te funkcje działają tylko po zalogowaniu.
 
 Zapytanie przechodzi przez naszą funkcję Supabase Edge do usługi AI na serwerach w USA. Wysyłamy:
 
@@ -87,9 +87,11 @@ Po wyrażeniu zgody na AI domyślnie wysyłane jest też podsumowanie. Możesz j
 
 Wzrost, waga, płeć i wiek są wysyłane tylko wtedy, gdy sam włączysz „Uwzględnij moje parametry”.
 
-Nigdy nie wysyłamy imienia, e-maila, ID użytkownika, zdjęć ani innych pomiarów. Wiadomość jest wysyłana tak, jak ją napiszesz, więc nie wpisuj w czacie niczego, czym nie chcesz się dzielić.
+Przycisk „Zdjęcie” wysyła zdjęcie posiłku, zmniejszone na telefonie. AI rozpoznaje na nim produkty i szacuje gramy, kalorie i makroskładniki, a Ty sprawdzasz wynik przed zapisaniem. Nie przechowujemy zdjęcia na serwerze ani w logach. Zdjęcia wymagają tej samej zgody co dietetyk AI. Nie fotografuj ludzi ani dokumentów.
 
-Zgodę na AI możesz wycofać w Ustawienia → AI. Potem zapytania do trenera i dietetyka nie są już wysyłane.
+Nigdy nie wysyłamy imienia, e-maila, ID użytkownika, zdjęć postępów ani innych pomiarów. Wiadomość jest wysyłana tak, jak ją napiszesz, więc nie wpisuj w czacie niczego, czym nie chcesz się dzielić.
+
+Zgodę na AI możesz wycofać w Ustawienia → AI. Potem zapytania do trenera i dietetyka ani zdjęcia posiłków nie są już wysyłane.
 
 Usługa AI działa w trybie bez przechowywania danych: zapytania nie są zapisywane ani używane do trenowania.
 
@@ -135,7 +137,7 @@ W aplikacji nie ma reklam, analityki, raportów o błędach ani śledzenia. Nie 
 
 - Konto, logowanie, e-maile do logowania, synchronizacja, wyszukiwanie produktów i wyszukiwanie ćwiczeń z AI: bez tego aplikacja nie zrobi tego, o co prosisz (wykonanie umowy, RODO, art. 6 ust. 1 lit. b).
 - Dane o zdrowiu na serwerze: Twoja wyraźna zgoda (art. 9 ust. 2 lit. a), więcej w części o danych o zdrowiu.
-- Trener AI i dietetyk AI: Twoja zgoda, o którą aplikacja prosi przed pierwszą wiadomością (art. 6 ust. 1 lit. a). Podsumowanie treningów lub dziennika i Twoje parametry to dane o zdrowiu, więc jest to też wyraźna zgoda na ich wysłanie do usługi AI (art. 9 ust. 2 lit. a).
+- Trener AI, dietetyk AI i rozpoznawanie posiłków ze zdjęcia: Twoja zgoda, o którą aplikacja prosi przed pierwszą wiadomością (art. 6 ust. 1 lit. a). Podsumowanie treningów lub dziennika i Twoje parametry to dane o zdrowiu, więc jest to też wyraźna zgoda na ich wysłanie do usługi AI (art. 9 ust. 2 lit. a).
 - Zgłoszenia odpowiedzi AI i licznik zapytań: nasz prawnie uzasadniony interes w ochronie usługi przed nadużyciami i analizie szkodliwych odpowiedzi (art. 6 ust. 1 lit. f).
 
 Nie musisz podawać nam żadnych danych. Bez konta i bez zgód aplikacja działa, niedostępne są tylko synchronizacja i AI.
