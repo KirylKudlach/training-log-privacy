@@ -93,7 +93,7 @@ You can withdraw your AI consent in Settings → AI. After that, no more request
 
 The AI service runs in zero data retention mode: requests are not stored and not used for training.
 
-If you tap “Report reply” under an AI reply and confirm, we keep the text of that reply, the chat type and your user ID on our server (Supabase, EU, Frankfurt). The developer uses this to review offensive replies. Your question is not sent.
+If you tap “Report reply” under an AI reply and confirm, we keep the text of that reply, the chat type and your user ID on our server (Supabase, EU, Frankfurt). We use them to review offensive replies. Your question is not sent.
 
 For daily limits, the server keeps a request counter: user ID, day, request type and count. Reports and the counter are deleted with your account.
 

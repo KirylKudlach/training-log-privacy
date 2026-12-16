@@ -93,7 +93,7 @@ Zgodę na AI możesz wycofać w Ustawienia → AI. Potem zapytania do trenera i 
 
 Usługa AI działa w trybie bez przechowywania danych: zapytania nie są zapisywane ani używane do trenowania.
 
-Jeśli pod odpowiedzią AI dotkniesz „Zgłoś odpowiedź” i potwierdzisz, zapiszemy na naszym serwerze (Supabase, UE, Frankfurt) treść tej odpowiedzi, rodzaj czatu i Twoje ID użytkownika. Dzięki temu programista sprawdza obraźliwe odpowiedzi. Twoje pytanie nie jest wysyłane.
+Jeśli pod odpowiedzią AI dotkniesz „Zgłoś odpowiedź” i potwierdzisz, zapiszemy na naszym serwerze (Supabase, UE, Frankfurt) treść tej odpowiedzi, rodzaj czatu i Twoje ID użytkownika. Na ich podstawie sprawdzamy obraźliwe odpowiedzi. Twoje pytanie nie jest wysyłane.
 
 Na potrzeby dziennych limitów serwer przechowuje licznik zapytań: ID użytkownika, dzień, rodzaj zapytania i ich liczbę. Zgłoszenia i licznik są usuwane razem z kontem.
 
