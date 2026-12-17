@@ -24,7 +24,6 @@ This information is never synced and never leaves your phone:
 
 - app settings;
 - your AI chat history and AI consents (except a reply you report, see the AI section);
-- sex and date of birth;
 - step goal;
 - auto-backup settings;
 - the Open Food Facts product cache;
@@ -48,7 +47,7 @@ When you sign in, the server receives:
 
 - workouts and your own exercises;
 - plans and programs;
-- body measurements;
+- body measurements, sex and date of birth;
 - your food diary (including the water you drink), your own foods and nutrition settings.
 
 Sync runs on PowerSync (EU region, Ireland). Data is stored in Supabase (Postgres, EU region, Frankfurt).
@@ -176,7 +175,7 @@ Open Settings → Account and tap “Delete account and all data”. This delete
 
 - your account;
 - all synced data, photos and AI reply reports on the server;
-- personal data on the device (sex, date of birth, AI chats and consents, step goal, auto-backup settings, your consent to server storage);
+- personal data on the device (AI chats and consents, step goal, auto-backup settings, your consent to server storage);
 - progress photo files and the food search cache on the device.
 
 Files you exported or saved with auto-backup outside the app are not deleted. You remove them yourself.

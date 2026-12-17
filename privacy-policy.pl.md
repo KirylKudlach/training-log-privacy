@@ -24,7 +24,6 @@ Te informacje nigdy nie są synchronizowane i nie opuszczają telefonu:
 
 - ustawienia aplikacji;
 - historia czatów z AI i Twoje zgody na AI (poza odpowiedzią, którą zgłosisz, więcej w części o AI);
-- płeć i data urodzenia;
 - cel kroków;
 - ustawienia automatycznej kopii;
 - pamięć podręczna produktów z Open Food Facts;
@@ -48,7 +47,7 @@ Gdy się zalogujesz, na serwer trafiają:
 
 - treningi i Twoje ćwiczenia;
 - plany i programy;
-- pomiary ciała;
+- pomiary ciała, płeć i data urodzenia;
 - dziennik żywienia (także wypitą wodę), Twoje produkty i ustawienia żywienia.
 
 Synchronizację obsługuje PowerSync (region UE, Irlandia). Dane są przechowywane w Supabase (Postgres, region UE, Frankfurt).
@@ -176,7 +175,7 @@ Otwórz Ustawienia → Konto i dotknij „Usuń konto i wszystkie dane”. Zosta
 
 - konto;
 - wszystkie zsynchronizowane dane, zdjęcia i zgłoszenia odpowiedzi AI na serwerze;
-- dane osobowe na urządzeniu (płeć, data urodzenia, czaty i zgody AI, cel kroków, ustawienia automatycznej kopii, zgoda na przechowywanie na serwerze);
+- dane osobowe na urządzeniu (czaty i zgody AI, cel kroków, ustawienia automatycznej kopii, zgoda na przechowywanie na serwerze);
 - pliki zdjęć postępów i pamięć podręczna wyszukiwania produktów na urządzeniu.
 
 Pliki wyeksportowane lub zapisane automatyczną kopią poza aplikacją zostają. Usuwasz je sam.
