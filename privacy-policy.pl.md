@@ -9,7 +9,7 @@ Treno to aplikacja do zapisywania treningów, pomiarów ciała i odżywiania. Ta
 - Bez konta wszystkie dane zostają na Twoim urządzeniu.
 - Z kontem treningi, pomiary, zdjęcia postępów i dziennik żywienia synchronizują się z serwerem w UE.
 - Funkcje AI wysyłają Twoje zapytanie na serwery w USA. Imię, e-mail i zdjęcia postępów nie są wysyłane. Zdjęcie posiłku jest wysyłane tylko wtedy, gdy sam rozpoznajesz danie ze zdjęcia.
-- W aplikacji nie ma reklam, analityki ani raportów o błędach. Nie sprzedajemy danych.
+- W aplikacji nie ma reklam ani analityki. Gdy aplikacja się zawiesi, techniczny raport o błędzie trafia do Sentry w UE; możesz to wyłączyć w Ustawienia → O aplikacji. Nie sprzedajemy danych.
 - Konto i wszystkie dane możesz usunąć w samej aplikacji.
 
 ## Kim jesteśmy
@@ -49,7 +49,7 @@ Gdy się zalogujesz, na serwer trafiają:
 - treningi i Twoje ćwiczenia;
 - plany i programy;
 - pomiary ciała;
-- dziennik żywienia, Twoje produkty i ustawienia żywienia.
+- dziennik żywienia (także wypitą wodę), Twoje produkty i ustawienia żywienia.
 
 Synchronizację obsługuje PowerSync (region UE, Irlandia). Dane są przechowywane w Supabase (Postgres, region UE, Frankfurt).
 
@@ -117,7 +117,7 @@ Dostęp możesz wyłączyć w ustawieniach Health Connect.
 
 ## Do czego służy aparat
 
-Aparat służy tylko do skanowania kodów kreskowych. Zdjęcia nie są zapisywane.
+Aparat służy do skanowania kodów kreskowych oraz, gdy naciśniesz przycisk „Zdjęcie”, do sfotografowania posiłku do rozpoznania. Aplikacja nie zapisuje tych zdjęć.
 
 ## Jakie powiadomienia wysyła aplikacja
 
@@ -131,20 +131,23 @@ Pliki trafiają tam, dokąd je wyślesz. Od tej chwili odpowiadasz za nie Ty.
 
 ## Czego nie robimy
 
-W aplikacji nie ma reklam, analityki, raportów o błędach ani śledzenia. Nie sprzedajemy Twoich danych i nie przekazujemy ich reklamodawcom.
+W aplikacji nie ma reklam, analityki ani śledzenia. Nie sprzedajemy Twoich danych i nie przekazujemy ich reklamodawcom.
+
+Raporty o awariach. Gdy aplikacja się zawiesi lub napotka błąd, wysyła techniczny raport do Sentry, abyśmy mogli go naprawić. Raport zawiera sam błąd i miejsce w kodzie, w którym wystąpił, wersję aplikacji, model urządzenia i wersję systemu oraz ekrany otwarte tuż przed błędem. Nie zawiera Twojego imienia, e-maila, identyfikatora konta, treningów, pomiarów, dziennika, zdjęć ani zrzutów ekranu. Adres IP służy do dostarczenia raportu, ale nie jest zapisywany. Raporty możesz wyłączyć w Ustawienia → O aplikacji → „Wysyłaj raporty o awariach”.
 
 ## Na jakiej podstawie przetwarzamy dane
 
 - Konto, logowanie, e-maile do logowania, synchronizacja, wyszukiwanie produktów i wyszukiwanie ćwiczeń z AI: bez tego aplikacja nie zrobi tego, o co prosisz (wykonanie umowy, RODO, art. 6 ust. 1 lit. b).
 - Dane o zdrowiu na serwerze: Twoja wyraźna zgoda (art. 9 ust. 2 lit. a), więcej w części o danych o zdrowiu.
 - Trener AI, dietetyk AI i rozpoznawanie posiłków ze zdjęcia: Twoja zgoda, o którą aplikacja prosi przed pierwszą wiadomością (art. 6 ust. 1 lit. a). Podsumowanie treningów lub dziennika i Twoje parametry to dane o zdrowiu, więc jest to też wyraźna zgoda na ich wysłanie do usługi AI (art. 9 ust. 2 lit. a).
+- Raporty o awariach: nasz prawnie uzasadniony interes w znajdowaniu i naprawianiu błędów aplikacji (art. 6 ust. 1 lit. f); możesz w każdej chwili wnieść sprzeciw, wyłączając je w Ustawienia → O aplikacji.
 - Zgłoszenia odpowiedzi AI i licznik zapytań: nasz prawnie uzasadniony interes w ochronie usługi przed nadużyciami i analizie szkodliwych odpowiedzi (art. 6 ust. 1 lit. f).
 
 Nie musisz podawać nam żadnych danych. Bez konta i bez zgód aplikacja działa, niedostępne są tylko synchronizacja i AI.
 
 ## Komu i dokąd przekazujemy dane
 
-Supabase przechowuje dane w UE (Frankfurt), a PowerSync działa w UE (Irlandia).
+Supabase przechowuje dane w UE (Frankfurt), a PowerSync działa w UE (Irlandia). Raporty o awariach przechowuje Sentry (Functional Software, Inc., USA) w swoim regionie UE (Niemcy); warunki przetwarzania danych Sentry obejmują standardowe klauzule umowne UE.
 
 Jeśli logujesz się przez Google, Facebook (Meta), VK ID (VK, Rosja) lub Yandex ID (Yandex, Rosja), ta usługa potwierdza Twoją tożsamość zgodnie z własną polityką prywatności, a Supabase otrzymuje e-mail i dane profilu. Niczego więcej tym usługom nie przekazujemy.
 
@@ -160,6 +163,8 @@ Kopię tych klauzul możesz otrzymać, pisząc na kudlachkiryl@gmail.com.
 Dane na serwerze są przechowywane, dopóki istnieje konto lub dopóki sam ich nie usuniesz.
 
 Liczniki zapytań do AI i zgłoszenia odpowiedzi AI są przechowywane do usunięcia konta.
+
+Raporty o awariach są usuwane automatycznie po 30 dniach.
 
 Dostawcy usług serwerowych przechowują krótkie logi techniczne (czas zapytania, błędy) przez okres, który sami ustalają.
 

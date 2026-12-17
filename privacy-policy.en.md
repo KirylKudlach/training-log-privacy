@@ -9,7 +9,7 @@ Treno is an app for logging workouts, body measurements and nutrition. This poli
 - Without an account, all your data stays on your device.
 - With an account, workouts, measurements, progress photos and food diary sync to a server in the EU.
 - AI features send your request to servers in the USA. Your name, e-mail and progress photos are not sent. A food photo is sent only when you ask AI to recognize a dish.
-- The app has no ads, no analytics and no crash reporting. We do not sell your data.
+- The app has no ads and no analytics. If the app crashes, a technical error report goes to Sentry in the EU; you can turn this off in Settings → About. We do not sell your data.
 - You can delete your account and all data right in the app.
 
 ## Who we are
@@ -49,7 +49,7 @@ When you sign in, the server receives:
 - workouts and your own exercises;
 - plans and programs;
 - body measurements;
-- your food diary, your own foods and nutrition settings.
+- your food diary (including the water you drink), your own foods and nutrition settings.
 
 Sync runs on PowerSync (EU region, Ireland). Data is stored in Supabase (Postgres, EU region, Frankfurt).
 
@@ -117,7 +117,7 @@ You can turn off access in Health Connect settings.
 
 ## Why the app uses the camera
 
-The camera is used only to scan barcodes. No pictures are saved.
+The camera is used to scan barcodes and, when you tap the “Photo” button, to photograph a meal for recognition. The app does not save these pictures.
 
 ## Which notifications the app sends
 
@@ -131,20 +131,23 @@ Files go wherever you send them. From then on, you are responsible for them.
 
 ## What we don’t do
 
-The app has no ads, analytics, crash reporting or tracking. We do not sell your data or share it with advertisers.
+The app has no ads, analytics or tracking. We do not sell your data or share it with advertisers.
+
+Crash reports. If the app crashes or hits an error, it sends a technical report to Sentry so we can fix it. The report contains the error and the place in the code where it happened, the app version, the device model and system version, and the screens opened just before the error. It does not contain your name, e-mail, account ID, workouts, measurements, diary, photos or screenshots. Your IP address is used to deliver the report but is not stored. You can turn reports off in Settings → About → “Send crash reports”.
 
 ## Our legal basis for using your data
 
 - Account, sign-in, sign-in e-mails, sync, food search and AI exercise search: the app needs this to do what you ask (performance of a contract, GDPR Art. 6(1)(b)).
 - Health data on the server: your explicit consent (Art. 9(2)(a)), see the section on health data.
 - AI coach, AI dietitian and food photo recognition: your consent, which the app asks for before your first message (Art. 6(1)(a)). The workout or diary summary and your body details are health data, so this is also your explicit consent to send them to the AI service (Art. 9(2)(a)).
+- Crash reports: our legitimate interest in finding and fixing errors in the app (Art. 6(1)(f)); you can object at any time by turning them off in Settings → About.
 - Reports on AI replies and the request counter: our legitimate interest in protecting the service from abuse and reviewing harmful replies (Art. 6(1)(f)).
 
 You do not have to give us any data. Without an account or consents the app still works; only sync and AI are unavailable.
 
 ## Who we share data with, and where
 
-Supabase stores data in the EU (Frankfurt), and PowerSync runs in the EU (Ireland).
+Supabase stores data in the EU (Frankfurt), and PowerSync runs in the EU (Ireland). Crash reports are stored by Sentry (Functional Software, Inc., USA) in its EU region (Germany); Sentry’s data processing terms include the EU standard contractual clauses.
 
 If you sign in with Google, Facebook (Meta), VK ID (VK, Russia) or Yandex ID (Yandex, Russia), that service confirms who you are under its own privacy policy, and Supabase receives your e-mail and profile details. We share nothing else with these services.
 
@@ -160,6 +163,8 @@ You can ask for a copy of these clauses at kudlachkiryl@gmail.com.
 Data on the server is kept while your account exists or until you delete it.
 
 AI request counters and AI reply reports are kept until the account is deleted.
+
+Crash reports are deleted automatically after 30 days.
 
 Our server providers keep short technical logs (request time, errors) for a period they set themselves.
 
