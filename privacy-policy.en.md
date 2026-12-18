@@ -24,7 +24,7 @@ This information is never synced and never leaves your phone:
 
 - app settings;
 - your AI chat history and AI consents (except a reply you report, see the AI section);
-- step goal;
+- step and water goals;
 - auto-backup settings;
 - the Open Food Facts product cache;
 - marks for the onboarding and tips you have seen.
@@ -175,7 +175,7 @@ Open Settings → Account and tap “Delete account and all data”. This delete
 
 - your account;
 - all synced data, photos and AI reply reports on the server;
-- personal data on the device (AI chats and consents, step goal, auto-backup settings, your consent to server storage);
+- personal data on the device (AI chats and consents, step and water goals, auto-backup settings, your consent to server storage);
 - progress photo files and the food search cache on the device.
 
 Files you exported or saved with auto-backup outside the app are not deleted. You remove them yourself.

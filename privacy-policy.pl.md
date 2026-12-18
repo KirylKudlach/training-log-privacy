@@ -24,7 +24,7 @@ Te informacje nigdy nie są synchronizowane i nie opuszczają telefonu:
 
 - ustawienia aplikacji;
 - historia czatów z AI i Twoje zgody na AI (poza odpowiedzią, którą zgłosisz, więcej w części o AI);
-- cel kroków;
+- cele kroków i wody;
 - ustawienia automatycznej kopii;
 - pamięć podręczna produktów z Open Food Facts;
 - znaczniki obejrzanego wprowadzenia i wskazówek.
@@ -175,7 +175,7 @@ Otwórz Ustawienia → Konto i dotknij „Usuń konto i wszystkie dane”. Zosta
 
 - konto;
 - wszystkie zsynchronizowane dane, zdjęcia i zgłoszenia odpowiedzi AI na serwerze;
-- dane osobowe na urządzeniu (czaty i zgody AI, cel kroków, ustawienia automatycznej kopii, zgoda na przechowywanie na serwerze);
+- dane osobowe na urządzeniu (czaty i zgody AI, cele kroków i wody, ustawienia automatycznej kopii, zgoda na przechowywanie na serwerze);
 - pliki zdjęć postępów i pamięć podręczna wyszukiwania produktów na urządzeniu.
 
 Pliki wyeksportowane lub zapisane automatyczną kopią poza aplikacją zostają. Usuwasz je sam.
