@@ -1,6 +1,6 @@
 # Privacy policy
 
-_Updated: 16 December 2026_
+_Updated: 19 December 2026_
 
 Silovo is an app for logging workouts, body measurements and nutrition. This policy explains what information we collect, why we need it, who we share it with and how you can control it.
 
@@ -30,6 +30,14 @@ This information is never synced and never leaves your phone:
 - marks for the onboarding and tips you have seen.
 
 Without an account, everything stays on the device. The only requests that leave it are the ones you start yourself: Open Food Facts searches and AI requests (AI needs an account).
+
+## How the web version works
+
+Silovo also works in a browser at app.gettreno.com. The pages of the web version are delivered by Cloudflare (Cloudflare, Inc., USA). Like any website host, Cloudflare sees your IP address and browser details when the pages load. It does not receive your workouts or other app data: with an account, those go to Supabase and PowerSync, as for the phone app.
+
+In the browser, the app keeps your data in the browser’s storage on that device, just as the phone app keeps it on the phone. Clearing this site’s data in the browser deletes it there; with an account, synced data stays on the server.
+
+Step count from Health Connect is not available in the browser.
 
 ## What we need for your account
 
@@ -152,6 +160,7 @@ If you sign in with Google, Facebook (Meta), VK ID (VK, Russia) or Yandex ID (Ya
 
 Some data is processed in the USA:
 
+- the pages of the web version are delivered by Cloudflare. It sees your IP address and browser details when the pages load and processes them under its data processing terms, which rely on the EU-U.S. Data Privacy Framework and the EU standard contractual clauses;
 - sign-in e-mails are sent by Resend. It receives your e-mail address and the message text and processes them under its data processing terms, which include the EU standard contractual clauses;
 - AI requests are processed by an AI service on servers in the USA. The transfer relies on the standard contractual clauses in the provider’s data processing terms.
 

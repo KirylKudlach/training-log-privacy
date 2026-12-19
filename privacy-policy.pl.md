@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-_Zaktualizowano: 16 grudnia 2026_
+_Zaktualizowano: 19 grudnia 2026_
 
 Silovo to aplikacja do zapisywania treningów, pomiarów ciała i odżywiania. Ta polityka wyjaśnia, jakie informacje zbieramy, do czego ich potrzebujemy, komu je przekazujemy i jak możesz nimi zarządzać.
 
@@ -30,6 +30,14 @@ Te informacje nigdy nie są synchronizowane i nie opuszczają telefonu:
 - znaczniki obejrzanego wprowadzenia i wskazówek.
 
 Bez konta wszystko zostaje na urządzeniu. Wychodzą z niego tylko zapytania, które uruchamiasz sam: wyszukiwanie w Open Food Facts i zapytania do AI (AI wymaga konta).
+
+## Jak działa wersja webowa
+
+Silovo działa też w przeglądarce pod adresem app.gettreno.com. Strony wersji webowej dostarcza Cloudflare (Cloudflare, Inc., USA). Jak każdy hosting stron, Cloudflare widzi Twój adres IP i dane przeglądarki, gdy strony się ładują. Nie otrzymuje Twoich treningów ani innych danych aplikacji: przy koncie trafiają one do Supabase i PowerSync, tak jak z aplikacji na telefonie.
+
+W przeglądarce aplikacja przechowuje dane w pamięci przeglądarki na tym urządzeniu, tak jak aplikacja na telefonie przechowuje je na telefonie. Wyczyszczenie danych tej strony w przeglądarce usuwa je tam; przy koncie zsynchronizowane dane zostają na serwerze.
+
+Kroki z Health Connect nie są dostępne w przeglądarce.
 
 ## Jakich danych potrzebujemy do konta
 
@@ -152,6 +160,7 @@ Jeśli logujesz się przez Google, Facebook (Meta), VK ID (VK, Rosja) lub Yandex
 
 Część danych jest przetwarzana w USA:
 
+- strony wersji webowej dostarcza Cloudflare. Widzi Twój adres IP i dane przeglądarki podczas ładowania stron i przetwarza je zgodnie ze swoimi warunkami przetwarzania danych, które opierają się na Ramach ochrony danych UE-USA i standardowych klauzulach umownych UE;
 - e-maile do logowania wysyła Resend. Otrzymuje Twój adres e-mail i treść wiadomości i przetwarza je zgodnie ze swoimi warunkami przetwarzania danych, które obejmują standardowe klauzule umowne UE;
 - zapytania do AI przetwarza usługa AI na serwerach w USA. Przekazanie odbywa się na podstawie standardowych klauzul umownych w warunkach przetwarzania danych dostawcy.
 
