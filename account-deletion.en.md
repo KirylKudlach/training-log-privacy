@@ -1,4 +1,4 @@
-# Treno — delete your account and data
+# Silovo — delete your account and data
 
 Developer: Kiryl Kudlach (kudlachkiryl@gmail.com)
 

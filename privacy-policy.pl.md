@@ -2,7 +2,7 @@
 
 _Zaktualizowano: 16 grudnia 2026_
 
-Treno to aplikacja do zapisywania treningów, pomiarów ciała i odżywiania. Ta polityka wyjaśnia, jakie informacje zbieramy, do czego ich potrzebujemy, komu je przekazujemy i jak możesz nimi zarządzać.
+Silovo to aplikacja do zapisywania treningów, pomiarów ciała i odżywiania. Ta polityka wyjaśnia, jakie informacje zbieramy, do czego ich potrzebujemy, komu je przekazujemy i jak możesz nimi zarządzać.
 
 ## Najważniejsze w skrócie
 
@@ -14,7 +14,7 @@ Treno to aplikacja do zapisywania treningów, pomiarów ciała i odżywiania. Ta
 
 ## Kim jesteśmy
 
-Treno tworzy Kiryl Kudlach, niezależny programista z Polski. W tej polityce „my” oznacza jego. Jest administratorem Twoich danych i odpowiada za nie jako osoba prywatna.
+Silovo tworzy Kiryl Kudlach, niezależny programista z Polski. W tej polityce „my” oznacza jego. Jest administratorem Twoich danych i odpowiada za nie jako osoba prywatna.
 
 Napisz do nas na kudlachkiryl@gmail.com.
 
@@ -198,7 +198,7 @@ Wiele z tego zrobisz w samej aplikacji. W pozostałych sprawach napisz do nas na
 
 ## Minimalny wiek
 
-Treno jest przeznaczone dla osób od 16 lat. Jeśli masz mniej niż 16 lat, nie zakładaj konta.
+Silovo jest przeznaczone dla osób od 16 lat. Jeśli masz mniej niż 16 lat, nie zakładaj konta.
 
 ## Jak informujemy o zmianach
 

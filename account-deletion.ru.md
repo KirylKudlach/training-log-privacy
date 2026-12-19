@@ -1,4 +1,4 @@
-# Treno — удаление аккаунта и данных
+# Silovo — удаление аккаунта и данных
 
 Разработчик: Kiryl Kudlach (kudlachkiryl@gmail.com)
 

@@ -2,7 +2,7 @@
 
 _Updated: 16 December 2026_
 
-Treno is an app for logging workouts, body measurements and nutrition. This policy explains what information we collect, why we need it, who we share it with and how you can control it.
+Silovo is an app for logging workouts, body measurements and nutrition. This policy explains what information we collect, why we need it, who we share it with and how you can control it.
 
 ## The short version
 
@@ -14,7 +14,7 @@ Treno is an app for logging workouts, body measurements and nutrition. This poli
 
 ## Who we are
 
-Treno is made by Kiryl Kudlach, an independent developer based in Poland. In this policy, “we” means him. He is the controller of your data and is responsible for it as a private person.
+Silovo is made by Kiryl Kudlach, an independent developer based in Poland. In this policy, “we” means him. He is the controller of your data and is responsible for it as a private person.
 
 You can write to us at kudlachkiryl@gmail.com.
 
@@ -198,7 +198,7 @@ You can do much of this right in the app. For anything else, write to us at kudl
 
 ## Minimum age
 
-Treno is for people aged 16 and over. If you are under 16, do not create an account.
+Silovo is for people aged 16 and over. If you are under 16, do not create an account.
 
 ## How we tell you about changes
 

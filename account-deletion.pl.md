@@ -1,4 +1,4 @@
-# Treno — usuwanie konta i danych
+# Silovo — usuwanie konta i danych
 
 Deweloper: Kiryl Kudlach (kudlachkiryl@gmail.com)
 
